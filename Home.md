@@ -1,4 +1,4 @@
-# SessionLens Wiki
+# SessionLens
 
 > Real-time monitor for Claude Code sessions — track costs, tokens, timelines, and activity across all your AI coding sessions from a single desktop app.
 
